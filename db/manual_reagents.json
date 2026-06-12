@@ -1,0 +1,207 @@
+{
+  "Ornamental Silvermoon Hanger": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 18
+    },
+    {
+      "name": "Refulgent Copper Ingot",
+      "item_id": 238197,
+      "quantity": 12
+    },
+    {
+      "name": "Gloaming Alloy",
+      "item_id": 238202,
+      "quantity": 3
+    },
+    {
+      "name": "Sterling Alloy",
+      "item_id": 238204,
+      "quantity": 3
+    }
+  ],
+  "Masterwork Crafting Hammer": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 12
+    },
+    {
+      "name": "Refulgent Copper Ingot",
+      "item_id": 238197,
+      "quantity": 8
+    },
+    {
+      "name": "Gloaming Alloy",
+      "item_id": 238202,
+      "quantity": 2
+    },
+    {
+      "name": "Sterling Alloy",
+      "item_id": 238204,
+      "quantity": 2
+    }
+  ],
+  "Self-Pouring Thalassian Sunwine": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 18
+    },
+    {
+      "name": "Crystalline Glass",
+      "item_id": 242787,
+      "quantity": 5
+    },
+    {
+      "name": "Radiant Shard",
+      "item_id": 243602,
+      "quantity": 10
+    },
+    {
+      "name": "Dawn Crystal",
+      "item_id": 243605,
+      "quantity": 5
+    }
+  ],
+  "Ambient Aethercharged Crystal": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 30
+    },
+    {
+      "name": "Song Gear",
+      "item_id": 243574,
+      "quantity": 10
+    },
+    {
+      "name": "Soul Sprocket",
+      "item_id": 243576,
+      "quantity": 10
+    },
+    {
+      "name": "Aetherlume",
+      "item_id": 243578,
+      "quantity": 5
+    },
+    {
+      "name": "Evercore",
+      "item_id": 243581,
+      "quantity": 5
+    }
+  ],
+  "Floating Void-Touched Tome": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 22
+    },
+    {
+      "name": "Codified Azeroot",
+      "item_id": 245764,
+      "quantity": 4
+    },
+    {
+      "name": "Soul Cipher",
+      "item_id": 245766,
+      "quantity": 8
+    }
+  ],
+  "Sin'dorei Phoenix Quill": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 4
+    },
+    {
+      "name": "Codified Azeroot",
+      "item_id": 245764,
+      "quantity": 1
+    },
+    {
+      "name": "Soul Cipher",
+      "item_id": 245766,
+      "quantity": 1
+    }
+  ],
+  "Homely Wall Shelves": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 24
+    },
+    {
+      "name": "Codified Azeroot",
+      "item_id": 245764,
+      "quantity": 4
+    },
+    {
+      "name": "Soul Cipher",
+      "item_id": 245766,
+      "quantity": 9
+    }
+  ],
+  "Wild Hanging Scroll": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 18
+    },
+    {
+      "name": "Codified Azeroot",
+      "item_id": 245764,
+      "quantity": 3
+    },
+    {
+      "name": "Soul Cipher",
+      "item_id": 245766,
+      "quantity": 7
+    }
+  ],
+  "Tenebrous Ren'dorei Armillary": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 26
+    },
+    {
+      "name": "Kaleidoscopic Prism",
+      "item_id": 240974,
+      "quantity": 1
+    },
+    {
+      "name": "Glimmering Gemdust",
+      "item_id": 242620,
+      "quantity": 5
+    },
+    {
+      "name": "Duskshrouded Stone",
+      "item_id": 242788,
+      "quantity": 15
+    }
+  ],
+  "Replica Haranir Mural": [
+    {
+      "name": "Thalassian Lumber",
+      "item_id": 256963,
+      "quantity": 48
+    },
+    {
+      "name": "Kaleidoscopic Prism",
+      "item_id": 240974,
+      "quantity": 1
+    },
+    {
+      "name": "Glimmering Gemdust",
+      "item_id": 242620,
+      "quantity": 5
+    },
+    {
+      "name": "Duskshrouded Stone",
+      "item_id": 242788,
+      "quantity": 25
+    }
+  ]
+}

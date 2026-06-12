@@ -1,0 +1,14 @@
+#!/bin/bash
+# Wrapper run by launchd every 2 hours to refresh prices + decor ownership.
+# launchd doesn't inherit your shell PATH, so we add rbenv's shims explicitly.
+set -euo pipefail
+
+# Derive the app directory from this script's location, so it's portable across machines.
+APP_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+# launchd/cron run with a bare PATH; add common Ruby locations (edit if you use asdf/rvm/etc).
+export PATH="$HOME/.rbenv/shims:$HOME/.asdf/shims:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+
+cd "$APP_DIR"
+echo "=== sync started $(date '+%Y-%m-%d %H:%M:%S') ==="
+bin/rails blizzard:sync
+echo "=== sync finished $(date '+%Y-%m-%d %H:%M:%S') ==="

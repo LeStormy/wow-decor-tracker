@@ -1,0 +1,47 @@
+<% content_for :title, "Expansions — WoW Housing Crafting Planner" %>
+
+<div class="mb-6">
+  <h1 class="text-2xl font-bold text-slate-100">Expansions</h1>
+  <p class="text-slate-400 mt-1">
+    Pick an expansion to see its crafting shopping list. Mark the items you already have
+    and their materials drop off the list automatically.
+  </p>
+</div>
+
+<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+  <% @expansions.each do |exp| %>
+    <% total = exp.items_count; bought = exp.bought_count; remaining = total - bought %>
+    <%= link_to expansion_path(exp),
+          class: "block rounded-xl border border-slate-800 bg-slate-900/60 p-5 hover:border-amber-500/50 hover:bg-slate-900 transition" do %>
+      <div class="flex items-start justify-between gap-2">
+        <div>
+          <div class="text-xs uppercase tracking-wide text-amber-400/80"><%= exp.short %></div>
+          <div class="text-lg font-semibold text-slate-100"><%= exp.name %></div>
+        </div>
+        <span class="shrink-0 rounded-full bg-slate-800 px-2.5 py-1 text-xs text-slate-300">
+          <%= total %> items
+        </span>
+      </div>
+
+      <div class="mt-4 flex items-center gap-2 text-sm">
+        <span class="text-emerald-300">🪓 <%= exp.lumber_name %></span>
+        <span class="text-slate-500">·</span>
+        <span class="text-slate-400"><%= exp.lumber_to_farm %> to farm</span>
+        <% if exp.lumber_achievement_earned %>
+          <span class="text-emerald-400/70" title="250 gathering achievement earned">✓</span>
+        <% end %>
+      </div>
+
+      <% pct = total.zero? ? 0 : (bought * 100.0 / total).round %>
+      <div class="mt-4">
+        <div class="flex justify-between text-xs text-slate-400 mb-1">
+          <span><%= remaining %> left to craft</span>
+          <span><%= bought %> owned · <%= pct %>%</span>
+        </div>
+        <div class="h-2 rounded-full bg-slate-800 overflow-hidden">
+          <div class="h-full bg-amber-500" style="width: <%= pct %>%"></div>
+        </div>
+      </div>
+    <% end %>
+  <% end %>
+</div>

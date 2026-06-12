@@ -1,0 +1,7453 @@
+{
+ "expansions": [
+  {
+   "name": "Classic",
+   "short": "Classic",
+   "slug": "classic",
+   "position": 1,
+   "lumber_name": "Ironwood Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "The Burning Crusade",
+   "short": "Outland",
+   "slug": "outland",
+   "position": 2,
+   "lumber_name": "Olemba Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "Wrath of the Lich King",
+   "short": "Northrend",
+   "slug": "northrend",
+   "position": 3,
+   "lumber_name": "Coldwind Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "Cataclysm",
+   "short": "Cataclysm",
+   "slug": "cataclysm",
+   "position": 4,
+   "lumber_name": "Ashwood Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "Mists of Pandaria",
+   "short": "Pandaria",
+   "slug": "pandaria",
+   "position": 5,
+   "lumber_name": "Bamboo Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "Warlords of Draenor",
+   "short": "Draenor",
+   "slug": "draenor",
+   "position": 6,
+   "lumber_name": "Shadowmoon Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "Legion",
+   "short": "Legion",
+   "slug": "legion",
+   "position": 7,
+   "lumber_name": "Fel-Touched Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "Battle for Azeroth",
+   "short": "Battle for Azeroth",
+   "slug": "battle-for-azeroth",
+   "position": 8,
+   "lumber_name": "Darkpine Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "Shadowlands",
+   "short": "Shadowlands",
+   "slug": "shadowlands",
+   "position": 9,
+   "lumber_name": "Arden Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "Dragonflight",
+   "short": "Dragonflight",
+   "slug": "dragonflight",
+   "position": 10,
+   "lumber_name": "Dragonpine Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "The War Within",
+   "short": "War Within",
+   "slug": "war-within",
+   "position": 11,
+   "lumber_name": "Dornic Fir Lumber",
+   "lumber_achievement_qty": 250
+  },
+  {
+   "name": "Midnight",
+   "short": "Midnight",
+   "slug": "midnight",
+   "position": 12,
+   "lumber_name": "Thalassian Lumber",
+   "lumber_achievement_qty": 250
+  }
+ ],
+ "items": [
+  {
+   "name": "Apothecary's Worktable",
+   "expansion": "Classic",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Crystal Vial",
+     "quantity": 6
+    },
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Essence of Undeath",
+     "quantity": 16
+    },
+    {
+     "name": "Arcanite Bar",
+     "quantity": 12
+    },
+    {
+     "name": "Black Lotus",
+     "quantity": 8
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Stoppered Black Potion",
+   "expansion": "Classic",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Crystal Vial",
+     "quantity": 1
+    },
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Dark Rune",
+     "quantity": 2
+    },
+    {
+     "name": "Black Dye",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Glazed Sin'dorei Vial",
+   "expansion": "Outland",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Crystal Vial",
+     "quantity": 1
+    },
+    {
+     "name": "Olemba Lumber",
+     "quantity": 6
+    },
+    {
+     "name": "Mad Alchemist's Potion",
+     "quantity": 5
+    },
+    {
+     "name": "Khorium Bar",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Shadow Council Torch",
+   "expansion": "Outland",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Flask of Blinding Light",
+     "quantity": 4
+    },
+    {
+     "name": "Hardened Adamantite Bar",
+     "quantity": 3
+    },
+    {
+     "name": "Primal Fire",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Stranglekelp Sack",
+   "expansion": "Outland",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Stranglekelp",
+     "quantity": 10
+    },
+    {
+     "name": "Bolt of Netherweave",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Icecrown Plague Canister",
+   "expansion": "Northrend",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Eternal Life",
+     "quantity": 2
+    },
+    {
+     "name": "Crazy Alchemist's Potion",
+     "quantity": 5
+    },
+    {
+     "name": "Frozen Orb",
+     "quantity": 1
+    },
+    {
+     "name": "Runic Healing Potion",
+     "quantity": 10
+    },
+    {
+     "name": "Frost Lotus",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "San'layn Blood Orb",
+   "expansion": "Northrend",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Lichbloom",
+     "quantity": 10
+    },
+    {
+     "name": "Eternal Shadow",
+     "quantity": 4
+    },
+    {
+     "name": "Frost Lotus",
+     "quantity": 3
+    },
+    {
+     "name": "Crystal Vial",
+     "quantity": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Gilnean Cauldron",
+   "expansion": "Cataclysm",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 16
+    },
+    {
+     "name": "Volatile Water",
+     "quantity": 40
+    },
+    {
+     "name": "Deepstone Oil",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Gilnean Green Potion",
+   "expansion": "Cataclysm",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Volatile Life",
+     "quantity": 5
+    },
+    {
+     "name": "Whiptail",
+     "quantity": 5
+    },
+    {
+     "name": "Azshara's Veil",
+     "quantity": 3
+    },
+    {
+     "name": "Crystal Vial",
+     "quantity": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Pandaren Alchemist's Kit",
+   "expansion": "Pandaria",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Green Tea Leaf",
+     "quantity": 12
+    },
+    {
+     "name": "Master Mana Potion",
+     "quantity": 5
+    },
+    {
+     "name": "Golden Lotus",
+     "quantity": 3
+    },
+    {
+     "name": "Crystal Vial",
+     "quantity": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Pandaren Alchemist's Retort",
+   "expansion": "Pandaria",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 6
+    },
+    {
+     "name": "Ghost Iron Bar",
+     "quantity": 6
+    },
+    {
+     "name": "Rain Poppy",
+     "quantity": 8
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Orcish Felblood Cauldron",
+   "expansion": "Draenor",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Felblight",
+     "quantity": 15
+    },
+    {
+     "name": "True Iron Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Alchemical Catalyst",
+     "quantity": 20
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Wine Barrel",
+   "expansion": "Draenor",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Sorcerous Water",
+     "quantity": 6
+    },
+    {
+     "name": "Gorgrond Grapes",
+     "quantity": 6
+    },
+    {
+     "name": "Alchemical Catalyst",
+     "quantity": 10
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Arcan'dor Cutting Fountain",
+   "expansion": "Legion",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 25
+    },
+    {
+     "name": "Felwort",
+     "quantity": 5
+    },
+    {
+     "name": "Ancient Mana Potion",
+     "quantity": 15
+    },
+    {
+     "name": "Sylvan Elixir",
+     "quantity": 20
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Starry Scrying Pool",
+   "expansion": "Legion",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Arkhana",
+     "quantity": 12
+    },
+    {
+     "name": "Starlight Rose",
+     "quantity": 2
+    },
+    {
+     "name": "Ancient Mana Potion",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Boralus Bottle Lamp",
+   "expansion": "Battle for Azeroth",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 5
+    },
+    {
+     "name": "Crystal Vial",
+     "quantity": 1
+    },
+    {
+     "name": "Sea Stalk",
+     "quantity": 8
+    },
+    {
+     "name": "Tidespray Linen",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Zandalari Bottle Shipment",
+   "expansion": "Battle for Azeroth",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Crystal Vial",
+     "quantity": 3
+    },
+    {
+     "name": "Anchor Weed",
+     "quantity": 3
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Sintallow Candles",
+   "expansion": "Shadowlands",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 9
+    },
+    {
+     "name": "Ground Widowbloom",
+     "quantity": 4
+    },
+    {
+     "name": "Sealing Wax",
+     "quantity": 6
+    },
+    {
+     "name": "Shrouded Cloth",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Veil-Secured Animacone",
+   "expansion": "Shadowlands",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Ground Nightshade",
+     "quantity": 3
+    },
+    {
+     "name": "Twilight Bark",
+     "quantity": 2
+    },
+    {
+     "name": "Essence of Rebirth",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Dragon Elixir Bottle",
+   "expansion": "Dragonflight",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 7
+    },
+    {
+     "name": "Scribe's Fastened Quill",
+     "quantity": 1
+    },
+    {
+     "name": "Draconic Vial",
+     "quantity": 1
+    },
+    {
+     "name": "Aerated Mana Potion",
+     "quantity": 3
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Verdant Valdrakken Vase",
+   "expansion": "Dragonflight",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 28
+    },
+    {
+     "name": "Glossy Stone",
+     "quantity": 6
+    },
+    {
+     "name": "Awakened Earth",
+     "quantity": 4
+    },
+    {
+     "name": "Omnium Draconis",
+     "quantity": 6
+    },
+    {
+     "name": "Khaz'gorite Ore",
+     "quantity": 3
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Boulder Springs Hot Tub",
+   "expansion": "War Within",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 34
+    },
+    {
+     "name": "Profaned Tinderbox",
+     "quantity": 4
+    },
+    {
+     "name": "Distilled Algari Freshwater",
+     "quantity": 12
+    },
+    {
+     "name": "Crystalline Powder",
+     "quantity": 6
+    },
+    {
+     "name": "Harmonious Horticulture",
+     "quantity": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Nerubian Alchemist's Retort",
+   "expansion": "War Within",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Viridian Charmcap",
+     "quantity": 2
+    },
+    {
+     "name": "Gilded Vial",
+     "quantity": 1
+    },
+    {
+     "name": "Slumbering Soul Serum",
+     "quantity": 3
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Shadowforge Sconce",
+   "expansion": "Classic",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Dark Iron Bar",
+     "quantity": 12
+    },
+    {
+     "name": "Lava Core",
+     "quantity": 4
+    },
+    {
+     "name": "Large Brilliant Shard",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Steel Ironforge Emblem",
+   "expansion": "Classic",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Dark Iron Bar",
+     "quantity": 20
+    },
+    {
+     "name": "Arcanite Bar",
+     "quantity": 8
+    },
+    {
+     "name": "Enchanted Leather",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Bronze Banner of the Exiled",
+   "expansion": "Outland",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Khorium Bar",
+     "quantity": 8
+    },
+    {
+     "name": "Primal Earth",
+     "quantity": 4
+    },
+    {
+     "name": "Primal Mooncloth",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Draenei Crystal Forge",
+   "expansion": "Outland",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Hardened Adamantite Bar",
+     "quantity": 8
+    },
+    {
+     "name": "Khorium Bar",
+     "quantity": 10
+    },
+    {
+     "name": "Primal Fire",
+     "quantity": 10
+    },
+    {
+     "name": "Skyfire Diamond",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Draenei Smith's Anvil",
+   "expansion": "Outland",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Hardened Adamantite Bar",
+     "quantity": 4
+    },
+    {
+     "name": "Khorium Bar",
+     "quantity": 6
+    },
+    {
+     "name": "Primal Earth",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Dalaran Runic Anvil",
+   "expansion": "Northrend",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Titansteel Bar",
+     "quantity": 8
+    },
+    {
+     "name": "Runed Orb",
+     "quantity": 6
+    },
+    {
+     "name": "Eternal Earth",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Dalaran Sewer Gate",
+   "expansion": "Northrend",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Titansteel Bar",
+     "quantity": 6
+    },
+    {
+     "name": "Runed Orb",
+     "quantity": 4
+    },
+    {
+     "name": "Eternal Water",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Dalaran Sun Sconce",
+   "expansion": "Northrend",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Titansteel Bar",
+     "quantity": 4
+    },
+    {
+     "name": "Eternal Fire",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Gilnean Pitchfork",
+   "expansion": "Cataclysm",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Elementium Bar",
+     "quantity": 12
+    },
+    {
+     "name": "Volatile Earth",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Standing Smoke Lamp",
+   "expansion": "Cataclysm",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 20
+    },
+    {
+     "name": "Ember Topaz",
+     "quantity": 8
+    },
+    {
+     "name": "Chaos Orb",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Pandaren Fireplace",
+   "expansion": "Pandaria",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Trillium Bar",
+     "quantity": 35
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Pandaren Signal Brazier",
+   "expansion": "Pandaria",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Living Steel",
+     "quantity": 3
+    },
+    {
+     "name": "Blood Spirit",
+     "quantity": 4
+    },
+    {
+     "name": "Coal",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Blackrock Weapon Rack",
+   "expansion": "Draenor",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 30
+    },
+    {
+     "name": "Raw Beast Hide",
+     "quantity": 15
+    },
+    {
+     "name": "Savage Blood",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Frostwall Forge",
+   "expansion": "Draenor",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "True Iron Ore",
+     "quantity": 50
+    },
+    {
+     "name": "Sorcerous Fire",
+     "quantity": 25
+    },
+    {
+     "name": "Primal Spirit",
+     "quantity": 5
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 25
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Suramar Fence",
+   "expansion": "Legion",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 10
+    },
+    {
+     "name": "Leylight Shard",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Suramar Fencepost",
+   "expansion": "Legion",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 5
+    },
+    {
+     "name": "Leylight Shard",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Tauren Soup Pot",
+   "expansion": "Legion",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 20
+    },
+    {
+     "name": "Flaked Sea Salt",
+     "quantity": 3
+    },
+    {
+     "name": "Highmountain Salmon",
+     "quantity": 5
+    },
+    {
+     "name": "River Onion",
+     "quantity": 3
+    },
+    {
+     "name": "Dalapeño Pepper",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Brennadam Grinder",
+   "expansion": "Battle for Azeroth",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Storm Silver Ore",
+     "quantity": 20
+    },
+    {
+     "name": "Meaty Haunch",
+     "quantity": 15
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Stormsong Stove",
+   "expansion": "Battle for Azeroth",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Storm Silver Ore",
+     "quantity": 25
+    },
+    {
+     "name": "Durable Flux",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Bejeweled Venthyr Chalice",
+   "expansion": "Shadowlands",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Sinvyr Ore",
+     "quantity": 3
+    },
+    {
+     "name": "Laestrite Ore",
+     "quantity": 5
+    },
+    {
+     "name": "Angerseye",
+     "quantity": 1
+    },
+    {
+     "name": "Essence of Torment",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Aspirant's Meditation Pool",
+   "expansion": "Shadowlands",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "Laestrite Ore",
+     "quantity": 20
+    },
+    {
+     "name": "Aerated Water",
+     "quantity": 20
+    },
+    {
+     "name": "Essence of Valor",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Valdrakken Hanging Cauldron",
+   "expansion": "Dragonflight",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 46
+    },
+    {
+     "name": "Rot-Resistant Cauldron",
+     "quantity": 1
+    },
+    {
+     "name": "Wildercloth",
+     "quantity": 4
+    },
+    {
+     "name": "Khaz'gorite Ore",
+     "quantity": 9
+    },
+    {
+     "name": "Potion of Frozen Focus",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Wingrest Signal Brazier",
+   "expansion": "Dragonflight",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 42
+    },
+    {
+     "name": "Primal Molten Alloy",
+     "quantity": 12
+    },
+    {
+     "name": "Queen's Ruby",
+     "quantity": 1
+    },
+    {
+     "name": "Mystic Sapphire",
+     "quantity": 1
+    },
+    {
+     "name": "Vibrant Emerald",
+     "quantity": 1
+    },
+    {
+     "name": "Sundered Onyx",
+     "quantity": 1
+    },
+    {
+     "name": "Eternity Amber",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Blacksmith Hammer"
+   ]
+  },
+  {
+   "name": "Rusting Bolted Bench",
+   "expansion": "War Within",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Handful of Bismuth Bolts",
+     "quantity": 4
+    },
+    {
+     "name": "Core Alloy",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Shredderwheel Storage Chest",
+   "expansion": "War Within",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Coreforged Skeleton Key",
+     "quantity": 1
+    },
+    {
+     "name": "Whimsical Wiring",
+     "quantity": 1
+    },
+    {
+     "name": "Core Alloy",
+     "quantity": 5
+    },
+    {
+     "name": "Charged Alloy",
+     "quantity": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Darkmaster's Mystical Brazier",
+   "expansion": "Classic",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Essence of Undeath",
+     "quantity": 16
+    },
+    {
+     "name": "Large Brilliant Shard",
+     "quantity": 12
+    },
+    {
+     "name": "Greater Eternal Essence",
+     "quantity": 8
+    },
+    {
+     "name": "Dark Rune",
+     "quantity": 8
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Tirisfal Hollow Campfire",
+   "expansion": "Classic",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Greater Eternal Essence",
+     "quantity": 12
+    },
+    {
+     "name": "Dense Stone",
+     "quantity": 12
+    },
+    {
+     "name": "Fiery Core",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Draenei Holo-Dais",
+   "expansion": "Outland",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Large Prismatic Shard",
+     "quantity": 4
+    },
+    {
+     "name": "Greater Planar Essence",
+     "quantity": 4
+    },
+    {
+     "name": "Arcane Dust",
+     "quantity": 12
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Draenei Holo-Path",
+   "expansion": "Outland",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Large Prismatic Shard",
+     "quantity": 4
+    },
+    {
+     "name": "Greater Planar Essence",
+     "quantity": 4
+    },
+    {
+     "name": "Arcane Dust",
+     "quantity": 12
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Aldor Stellar Console",
+   "expansion": "Outland",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Void Crystal",
+     "quantity": 6
+    },
+    {
+     "name": "Large Prismatic Shard",
+     "quantity": 6
+    },
+    {
+     "name": "Greater Planar Essence",
+     "quantity": 8
+    },
+    {
+     "name": "Arcane Dust",
+     "quantity": 20
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Mark of the Mages' Eye",
+   "expansion": "Northrend",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Abyss Crystal",
+     "quantity": 2
+    },
+    {
+     "name": "Greater Cosmic Essence",
+     "quantity": 6
+    },
+    {
+     "name": "Infinite Dust",
+     "quantity": 8
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Stampwhistle's Postal Portal",
+   "expansion": "Northrend",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Abyss Crystal",
+     "quantity": 3
+    },
+    {
+     "name": "Greater Cosmic Essence",
+     "quantity": 3
+    },
+    {
+     "name": "Titanium Bar",
+     "quantity": 4
+    },
+    {
+     "name": "Bolt of Frostweave",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Twilight Fire Canister",
+   "expansion": "Cataclysm",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Hardened Elementium Bar",
+     "quantity": 2
+    },
+    {
+     "name": "Living Ember",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Pyrewood Glass Bottle",
+   "expansion": "Cataclysm",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Crystal Vial",
+     "quantity": 1
+    },
+    {
+     "name": "Hypnotic Dust",
+     "quantity": 6
+    },
+    {
+     "name": "Volatile Fire",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Intense Mogu Brazier",
+   "expansion": "Pandaria",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Sha Crystal",
+     "quantity": 15
+    },
+    {
+     "name": "Haunting Spirit",
+     "quantity": 4
+    },
+    {
+     "name": "Coal",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Pandaren Table Lamp",
+   "expansion": "Pandaria",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 2
+    },
+    {
+     "name": "Ethereal Shard",
+     "quantity": 9
+    },
+    {
+     "name": "Windwool Cloth",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Draenethyst String Lights",
+   "expansion": "Draenor",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Luminous Shard",
+     "quantity": 6
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 5
+    },
+    {
+     "name": "Sumptuous Fur",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Ancestral Signal Brazier",
+   "expansion": "Draenor",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Temporal Crystal",
+     "quantity": 12
+    },
+    {
+     "name": "Sorcerous Fire",
+     "quantity": 8
+    },
+    {
+     "name": "Sorcerous Earth",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Nightspire Fountain",
+   "expansion": "Legion",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 48
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 25
+    },
+    {
+     "name": "Leylight Shard",
+     "quantity": 25
+    },
+    {
+     "name": "Ancient Mana Potion",
+     "quantity": 10
+    },
+    {
+     "name": "Blood of Sargeras",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Suramar Containment Cell",
+   "expansion": "Legion",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 34
+    },
+    {
+     "name": "Chaos Crystal",
+     "quantity": 16
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 10
+    },
+    {
+     "name": "Blood of Sargeras",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Tidesage's Totem",
+   "expansion": "Battle for Azeroth",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Osmenite Ore",
+     "quantity": 30
+    },
+    {
+     "name": "Veiled Crystal",
+     "quantity": 2
+    },
+    {
+     "name": "Gloom Dust",
+     "quantity": 15
+    },
+    {
+     "name": "Distilled Water",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Drust Enchanter's Rod",
+   "expansion": "Battle for Azeroth",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 6
+    },
+    {
+     "name": "Umbra Shard",
+     "quantity": 4
+    },
+    {
+     "name": "Coarse Leather",
+     "quantity": 2
+    },
+    {
+     "name": "Calcified Bone",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Venthyr Anima Bottle",
+   "expansion": "Shadowlands",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 6
+    },
+    {
+     "name": "Soul Dust",
+     "quantity": 4
+    },
+    {
+     "name": "Sinvyr Ore",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Ardenweald Lamppost",
+   "expansion": "Shadowlands",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Eternal Crystal",
+     "quantity": 8
+    },
+    {
+     "name": "Soul Dust",
+     "quantity": 15
+    },
+    {
+     "name": "Twilight Bark",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Draconic Scribe's Basin",
+   "expansion": "Dragonflight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Five Flights' Grimoire",
+     "quantity": 1
+    },
+    {
+     "name": "Resonant Crystal",
+     "quantity": 5
+    },
+    {
+     "name": "Glittering Parchment",
+     "quantity": 9
+    },
+    {
+     "name": "Khaz'gorite Ore",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Five Flights' Grimoire",
+   "expansion": "Dragonflight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Wildercloth",
+     "quantity": 2
+    },
+    {
+     "name": "Awakened Air",
+     "quantity": 1
+    },
+    {
+     "name": "Glittering Parchment",
+     "quantity": 4
+    },
+    {
+     "name": "Vibrant Shard",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Dornogal Hanging Sconce",
+   "expansion": "War Within",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Gleaming Shard",
+     "quantity": 4
+    },
+    {
+     "name": "Core Alloy",
+     "quantity": 2
+    },
+    {
+     "name": "Oil of Beledar's Grace",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Replica Awakening Machine Stasis Pod",
+   "expansion": "War Within",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Ringing Deeps Ingot",
+     "quantity": 6
+    },
+    {
+     "name": "Crystalline Powder",
+     "quantity": 5
+    },
+    {
+     "name": "Refulgent Crystal",
+     "quantity": 8
+    },
+    {
+     "name": "Gyrating Gear",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Runed Enchanting Rod"
+   ]
+  },
+  {
+   "name": "Dark Iron Table Saw",
+   "expansion": "Classic",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Dark Iron Bar",
+     "quantity": 12
+    },
+    {
+     "name": "Delicate Arcanite Converter",
+     "quantity": 8
+    },
+    {
+     "name": "Essence of Earth",
+     "quantity": 8
+    },
+    {
+     "name": "Thorium Widget",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Gnomish Steam-Powered Bed",
+   "expansion": "Classic",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Thorium Tube",
+     "quantity": 4
+    },
+    {
+     "name": "Delicate Arcanite Converter",
+     "quantity": 4
+    },
+    {
+     "name": "Essence of Fire",
+     "quantity": 4
+    },
+    {
+     "name": "Bolt of Runecloth",
+     "quantity": 8
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Draenei Holo-Projector Pedestal",
+   "expansion": "Outland",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Felsteel Stabilizer",
+     "quantity": 6
+    },
+    {
+     "name": "Khorium Power Core",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Draenei Transmitter",
+   "expansion": "Outland",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Handful of Fel Iron Bolts",
+     "quantity": 6
+    },
+    {
+     "name": "Fel Iron Casing",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Tempest Keep Cryo-Pod",
+   "expansion": "Outland",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Icy Blasting Primers",
+     "quantity": 50
+    },
+    {
+     "name": "Handful of Fel Iron Bolts",
+     "quantity": 12
+    },
+    {
+     "name": "Khorium Power Core",
+     "quantity": 4
+    },
+    {
+     "name": "Hardened Adamantite Tube",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Home Defense Gadget",
+   "expansion": "Northrend",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 28
+    },
+    {
+     "name": "Goblin-Machined Piston",
+     "quantity": 2
+    },
+    {
+     "name": "Handful of Cobalt Bolts",
+     "quantity": 12
+    },
+    {
+     "name": "Overcharged Capacitor",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Joybuzz's Joyful Wall of Trains",
+   "expansion": "Northrend",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 1
+    },
+    {
+     "name": "Titanium Bar",
+     "quantity": 1
+    },
+    {
+     "name": "Frosteel Tube",
+     "quantity": 1
+    },
+    {
+     "name": "Overcharged Capacitor",
+     "quantity": 1
+    },
+    {
+     "name": "Handful of Bolts",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Resizable All-Purpose Gear",
+   "expansion": "Northrend",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Titanium Bar",
+     "quantity": 20
+    },
+    {
+     "name": "Handful of Cobalt Bolts",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Gilnean Problem Solver",
+   "expansion": "Cataclysm",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Hardened Elementium Bar",
+     "quantity": 4
+    },
+    {
+     "name": "Handful of Obsidium Bolts",
+     "quantity": 8
+    },
+    {
+     "name": "Embersilk Cloth",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Small Gilnean Windmill",
+   "expansion": "Cataclysm",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 15
+    },
+    {
+     "name": "Handful of Obsidium Bolts",
+     "quantity": 6
+    },
+    {
+     "name": "Savage Leather",
+     "quantity": 12
+    },
+    {
+     "name": "Electrified Ether",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Halfhill Cookpot",
+   "expansion": "Pandaria",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Trillium Bar",
+     "quantity": 20
+    },
+    {
+     "name": "Ghost Iron Bolts",
+     "quantity": 12
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 8
+    },
+    {
+     "name": "Coal",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Reconstructed Mogu Lightning Drill",
+   "expansion": "Pandaria",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Trillium Bar",
+     "quantity": 40
+    },
+    {
+     "name": "High-Explosive Gunpowder",
+     "quantity": 30
+    },
+    {
+     "name": "Ghost Iron Bolts",
+     "quantity": 16
+    },
+    {
+     "name": "Desecrated Oil",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Draenei Stargazer's Telescope",
+   "expansion": "Draenor",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 20
+    },
+    {
+     "name": "Temporal Crystal",
+     "quantity": 3
+    },
+    {
+     "name": "Sorcerous Air",
+     "quantity": 12
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Frostwall Architect's Table",
+   "expansion": "Draenor",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "True Iron Ore",
+     "quantity": 15
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Cerulean Pigment",
+     "quantity": 5
+    },
+    {
+     "name": "Light Parchment",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Dalaran Auto-Hammer",
+   "expansion": "Legion",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 22
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 15
+    }
+   ],
+   "notes": [
+    "Auto-Hammer"
+   ]
+  },
+  {
+   "name": "Failed Failure Detection Pylon",
+   "expansion": "Legion",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 28
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 20
+    },
+    {
+     "name": "Oversized Blasting Cap",
+     "quantity": 15
+    },
+    {
+     "name": "Loose Trigger",
+     "quantity": 10
+    },
+    {
+     "name": "Shadowruby",
+     "quantity": 3
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Deactivated Atomic Recalibrator",
+   "expansion": "Battle for Azeroth",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 42
+    },
+    {
+     "name": "Storm Silver Ore",
+     "quantity": 30
+    },
+    {
+     "name": "Monelite Ore",
+     "quantity": 35
+    },
+    {
+     "name": "Insulated Wiring",
+     "quantity": 20
+    },
+    {
+     "name": "Energy Cell",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Anvil"
+   ]
+  },
+  {
+   "name": "Gnomish Tesla Mega-Coil",
+   "expansion": "Battle for Azeroth",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "Insulated Wiring",
+     "quantity": 18
+    },
+    {
+     "name": "Chemical Blasting Cap",
+     "quantity": 15
+    },
+    {
+     "name": "Storm Silver Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Monelite Ore",
+     "quantity": 20
+    },
+    {
+     "name": "Energy Cell",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Anvil"
+   ]
+  },
+  {
+   "name": "Mechagon Miniature Artificial Sun",
+   "expansion": "Battle for Azeroth",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Insulated Wiring",
+     "quantity": 6
+    },
+    {
+     "name": "Storm Silver",
+     "quantity": 8
+    },
+    {
+     "name": "Monelite Ore",
+     "quantity": 8
+    },
+    {
+     "name": "Amberblaze",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Anvil"
+   ]
+  },
+  {
+   "name": "Cartel Xy Capture Crate",
+   "expansion": "Shadowlands",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 42
+    },
+    {
+     "name": "Laestrite Skeleton Key",
+     "quantity": 1
+    },
+    {
+     "name": "Handful of Laestrite Bolts",
+     "quantity": 8
+    },
+    {
+     "name": "Shadowghast Ingot",
+     "quantity": 15
+    },
+    {
+     "name": "Mortal Coiled Spring",
+     "quantity": 6
+    },
+    {
+     "name": "Porous Polishing Abrasive",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Kyrian Anima Barrel",
+   "expansion": "Shadowlands",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Solenium Ore",
+     "quantity": 6
+    },
+    {
+     "name": "Umbryl",
+     "quantity": 2
+    },
+    {
+     "name": "Porous Polishing Abrasive",
+     "quantity": 4
+    },
+    {
+     "name": "Essence of Valor",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Thaldraszus Telescope",
+   "expansion": "Dragonflight",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Frameless Lens",
+     "quantity": 2
+    },
+    {
+     "name": "Handful of Serevite Bolts",
+     "quantity": 4
+    },
+    {
+     "name": "Shock-Spring Coil",
+     "quantity": 4
+    },
+    {
+     "name": "Reinforced Machine Chassis",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Titanic Tyrhold Fountain",
+   "expansion": "Dragonflight",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Awakened Order",
+     "quantity": 4
+    },
+    {
+     "name": "Iridescent Water",
+     "quantity": 20
+    },
+    {
+     "name": "Glowing Titan Orb",
+     "quantity": 2
+    },
+    {
+     "name": "Handful of Serevite Bolts",
+     "quantity": 8
+    },
+    {
+     "name": "Greased-Up Gears",
+     "quantity": 7
+    },
+    {
+     "name": "Reinforced Machine Chassis",
+     "quantity": 9
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Replica Rumbling Wastes Drill Pod",
+   "expansion": "War Within",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 42
+    },
+    {
+     "name": "Vial of Kaheti Oils",
+     "quantity": 1
+    },
+    {
+     "name": "Ambivalent Amber",
+     "quantity": 1
+    },
+    {
+     "name": "Handful of Bismuth Bolts",
+     "quantity": 18
+    },
+    {
+     "name": "Gyrating Gear",
+     "quantity": 6
+    },
+    {
+     "name": "Entropy Enhance",
+     "quantity": 10
+    },
+    {
+     "name": "Core Alloy",
+     "quantity": 15
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Schmancy Goblin String Lights",
+   "expansion": "War Within",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Glittering Glass",
+     "quantity": 6
+    },
+    {
+     "name": "Whimsical Wiring",
+     "quantity": 6
+    },
+    {
+     "name": "Chaos Circuit",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Anvil",
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ]
+  },
+  {
+   "name": "Brill Coffin",
+   "expansion": "Classic",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Essence of Undeath",
+     "quantity": 8
+    },
+    {
+     "name": "Essence of Earth",
+     "quantity": 8
+    },
+    {
+     "name": "Ink of the Sky",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Brill Coffin Lid",
+   "expansion": "Classic",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Essence of Undeath",
+     "quantity": 4
+    },
+    {
+     "name": "Essence of Earth",
+     "quantity": 2
+    },
+    {
+     "name": "Ink of the Sky",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Kharanos Bookcase",
+   "expansion": "Classic",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Scroll of Intellect IV",
+     "quantity": 50
+    },
+    {
+     "name": "Dense Stone",
+     "quantity": 24
+    },
+    {
+     "name": "Thorium Bar",
+     "quantity": 12
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Thunder Bluff Totem",
+   "expansion": "Classic",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Essence of Earth",
+     "quantity": 8
+    },
+    {
+     "name": "Fiery Ink",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Wooden Ironforge Table",
+   "expansion": "Classic",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "Truesilver Bar",
+     "quantity": 12
+    },
+    {
+     "name": "Royal Ink",
+     "quantity": 8
+    },
+    {
+     "name": "Enchanted Leather",
+     "quantity": 8
+    },
+    {
+     "name": "Mithril Filigree",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Aldor Bookcase",
+   "expansion": "Outland",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Scroll of Intellect VI",
+     "quantity": 50
+    },
+    {
+     "name": "Ethereal Ink",
+     "quantity": 10
+    },
+    {
+     "name": "Primal Earth",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Crystal Signpost",
+   "expansion": "Outland",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Greater Planar Essence",
+     "quantity": 4
+    },
+    {
+     "name": "Darkflame Ink",
+     "quantity": 3
+    },
+    {
+     "name": "Light Parchment",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Gilded Draenei Round Table",
+   "expansion": "Outland",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Heavy Knothide Leather",
+     "quantity": 3
+    },
+    {
+     "name": "Khorium Bar",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Halaa Bench",
+   "expansion": "Outland",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Heavy Knothide Leather",
+     "quantity": 3
+    },
+    {
+     "name": "Primal Mana",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Talon King's Totem",
+   "expansion": "Outland",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Ethereal Ink",
+     "quantity": 3
+    },
+    {
+     "name": "Primal Life",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Dalaran Post",
+   "expansion": "Northrend",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Cobalt Bar",
+     "quantity": 6
+    },
+    {
+     "name": "Ink of the Sea",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Dalaran Scholar's Bookcase",
+   "expansion": "Northrend",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "Titansteel Bar",
+     "quantity": 12
+    },
+    {
+     "name": "Snowfall Ink",
+     "quantity": 6
+    },
+    {
+     "name": "Ink of the Sea",
+     "quantity": 6
+    },
+    {
+     "name": "Ametrine",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Dalaran Street Sign",
+   "expansion": "Northrend",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Titanium Bar",
+     "quantity": 6
+    },
+    {
+     "name": "Ink of the Sea",
+     "quantity": 5
+    },
+    {
+     "name": "Light Parchment",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Kirin Tor Crate",
+   "expansion": "Northrend",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 6
+    },
+    {
+     "name": "Ametrine",
+     "quantity": 2
+    },
+    {
+     "name": "Snowfall Ink",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Silver Dalaran Bench",
+   "expansion": "Northrend",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Titansteel Bar",
+     "quantity": 4
+    },
+    {
+     "name": "Snowfall Ink",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Gilnean Map",
+   "expansion": "Cataclysm",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Blackfallow Ink",
+     "quantity": 8
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 3
+    },
+    {
+     "name": "Light Parchment",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Gilnean Postbox",
+   "expansion": "Cataclysm",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Elementium Bar",
+     "quantity": 12
+    },
+    {
+     "name": "Blackfallow Ink",
+     "quantity": 10
+    },
+    {
+     "name": "Obsidium Skeleton Key",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Gilnean Rocking Chair",
+   "expansion": "Cataclysm",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Inferno Ink",
+     "quantity": 8
+    },
+    {
+     "name": "Volatile Air",
+     "quantity": 6
+    },
+    {
+     "name": "Deepstone Oil",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Gilnean Wall Shelf",
+   "expansion": "Cataclysm",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Blackfallow Ink",
+     "quantity": 4
+    },
+    {
+     "name": "Elementium Bar",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Gilnean Wooden Table",
+   "expansion": "Cataclysm",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Inferno Ink",
+     "quantity": 8
+    },
+    {
+     "name": "Volatile Earth",
+     "quantity": 6
+    },
+    {
+     "name": "Deepstone Oil",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Hanging Paper Lanterns",
+   "expansion": "Pandaria",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Starlight Ink",
+     "quantity": 5
+    },
+    {
+     "name": "Bolt of Windwool Cloth",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Lucky Traveler's Bench",
+   "expansion": "Pandaria",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Ink of Dreams",
+     "quantity": 6
+    },
+    {
+     "name": "Desecrated Oil",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Lorewalker's Bookcase",
+   "expansion": "Pandaria",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "Starlight Ink",
+     "quantity": 20
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 8
+    },
+    {
+     "name": "Living Steel",
+     "quantity": 4
+    },
+    {
+     "name": "Light Parchment",
+     "quantity": 18
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Pandaren Wooden Table",
+   "expansion": "Pandaria",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Ink of Dreams",
+     "quantity": 6
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 4
+    },
+    {
+     "name": "Desecrated Oil",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Square Pandaren Table",
+   "expansion": "Pandaria",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Ink of Dreams",
+     "quantity": 6
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Frostwall Elevated Brazier",
+   "expansion": "Draenor",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "True Iron Ore",
+     "quantity": 20
+    },
+    {
+     "name": "Savage Blood",
+     "quantity": 10
+    },
+    {
+     "name": "Sorcerous Fire",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Orcish Fence",
+   "expansion": "Draenor",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "True Iron Ore",
+     "quantity": 15
+    },
+    {
+     "name": "Sorcerous Earth",
+     "quantity": 8
+    },
+    {
+     "name": "Sumptuous Fur",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Orcish Fencepost",
+   "expansion": "Draenor",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "True Iron Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Sorcerous Earth",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Orcish Banded Barrel",
+   "expansion": "Draenor",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 6
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 8
+    },
+    {
+     "name": "Cerulean Pigment",
+     "quantity": 6
+    },
+    {
+     "name": "Sorcerous Earth",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Wooden Shipping Crate",
+   "expansion": "Draenor",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 12
+    },
+    {
+     "name": "Cerulean Pigment",
+     "quantity": 10
+    },
+    {
+     "name": "Sorcerous Earth",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Covered Square Suramar Table",
+   "expansion": "Legion",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Roseate Pigment",
+     "quantity": 25
+    },
+    {
+     "name": "Imbued Silkweave",
+     "quantity": 6
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 15
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Dalaran Display Shelves",
+   "expansion": "Legion",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 22
+    },
+    {
+     "name": "Roseate Pigment",
+     "quantity": 15
+    },
+    {
+     "name": "Astral Glory",
+     "quantity": 10
+    },
+    {
+     "name": "Straszan Mark",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Nightborne Jeweler's Table",
+   "expansion": "Legion",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 28
+    },
+    {
+     "name": "Gem Chip",
+     "quantity": 5
+    },
+    {
+     "name": "Sallow Pigment",
+     "quantity": 20
+    },
+    {
+     "name": "Roseate Pigment",
+     "quantity": 10
+    },
+    {
+     "name": "Imbued Silkweave",
+     "quantity": 3
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Suramar Dresser",
+   "expansion": "Legion",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Sallow Pigment",
+     "quantity": 25
+    },
+    {
+     "name": "Roseate Pigment",
+     "quantity": 10
+    },
+    {
+     "name": "Imbued Silkweave",
+     "quantity": 6
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 15
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Suramar Storage Crate",
+   "expansion": "Legion",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Sallow Pigment",
+     "quantity": 20
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 12
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Tauren Storage Chest",
+   "expansion": "Legion",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Roseate Pigment",
+     "quantity": 10
+    },
+    {
+     "name": "Sallow Pigment",
+     "quantity": 15
+    },
+    {
+     "name": "Shal'dorei Silk",
+     "quantity": 8
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Boralus Barrel",
+   "expansion": "Battle for Azeroth",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 6
+    },
+    {
+     "name": "Aromatic Fish Oil",
+     "quantity": 5
+    },
+    {
+     "name": "Tidespray Linen",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Boralus Bookshelf",
+   "expansion": "Battle for Azeroth",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Tidespray Linen",
+     "quantity": 8
+    },
+    {
+     "name": "Monelite Ore",
+     "quantity": 8
+    },
+    {
+     "name": "Aromatic Fish Oil",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Gilded Zandalari Table",
+   "expansion": "Battle for Azeroth",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Ultramarine Ink",
+     "quantity": 20
+    },
+    {
+     "name": "Monelite Ore",
+     "quantity": 24
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Proudmoore Shipping Crate",
+   "expansion": "Battle for Azeroth",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Ultramarine Ink",
+     "quantity": 5
+    },
+    {
+     "name": "Aromatic Fish Oil",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Zuldazar Fence",
+   "expansion": "Battle for Azeroth",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Monelite Ore",
+     "quantity": 18
+    },
+    {
+     "name": "Crimson Ink",
+     "quantity": 8
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Zuldazar Fencepost",
+   "expansion": "Battle for Azeroth",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Monelite Ore",
+     "quantity": 6
+    },
+    {
+     "name": "Crimson Ink",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Ardenweald Hanging Baskets",
+   "expansion": "Shadowlands",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Shrouded Cloth",
+     "quantity": 5
+    },
+    {
+     "name": "Twilight Bark",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Aspiring Soul's Chair",
+   "expansion": "Shadowlands",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 28
+    },
+    {
+     "name": "Luminous Ink",
+     "quantity": 15
+    },
+    {
+     "name": "Umbryl",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Broker's Hex Table",
+   "expansion": "Shadowlands",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 24
+    },
+    {
+     "name": "Lightless Silk",
+     "quantity": 8
+    },
+    {
+     "name": "Laestrite Ore",
+     "quantity": 8
+    },
+    {
+     "name": "Luminous Ink",
+     "quantity": 8
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Cartel Ta Bookcase",
+   "expansion": "Shadowlands",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Solenium Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Luminous Ink",
+     "quantity": 16
+    },
+    {
+     "name": "Umbryl",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Hollow Night Fae Shrine",
+   "expansion": "Shadowlands",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Tranquil Ink",
+     "quantity": 25
+    },
+    {
+     "name": "Soul Dust",
+     "quantity": 15
+    },
+    {
+     "name": "Essence of Rebirth",
+     "quantity": 8
+    },
+    {
+     "name": "Shrouded Cloth",
+     "quantity": 4
+    },
+    {
+     "name": "Twilight Bark",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Large Revendreth Storage Crate",
+   "expansion": "Shadowlands",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Sinvyr Ore",
+     "quantity": 5
+    },
+    {
+     "name": "Umbral Ink",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Tome of Maldraxxian Rituals",
+   "expansion": "Shadowlands",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Tranquil Ink",
+     "quantity": 5
+    },
+    {
+     "name": "Straddling Jewel Doublet",
+     "quantity": 1
+    },
+    {
+     "name": "Pallid Bone",
+     "quantity": 8
+    },
+    {
+     "name": "Dark Parchment",
+     "quantity": 10
+    },
+    {
+     "name": "Essence of Servitude",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Literature of the Blue Dragonflight",
+   "expansion": "Dragonflight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Glittering Parchment",
+     "quantity": 15
+    },
+    {
+     "name": "Blazing Ink",
+     "quantity": 3
+    },
+    {
+     "name": "Flourishing Ink",
+     "quantity": 4
+    },
+    {
+     "name": "Serene Ink",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Literature of the Green Dragonflight",
+   "expansion": "Dragonflight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Glittering Parchment",
+     "quantity": 16
+    },
+    {
+     "name": "Blazing Ink",
+     "quantity": 2
+    },
+    {
+     "name": "Flourishing Ink",
+     "quantity": 6
+    },
+    {
+     "name": "Serene Ink",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Literature of the Red Dragonflight",
+   "expansion": "Dragonflight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Glittering Parchment",
+     "quantity": 16
+    },
+    {
+     "name": "Blazing Ink",
+     "quantity": 7
+    },
+    {
+     "name": "Serene Ink",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Long Valdrakken Storage Crate",
+   "expansion": "Dragonflight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 14
+    },
+    {
+     "name": "Serevite Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Blazing Ink",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Valdrakken Banded Barrel",
+   "expansion": "Dragonflight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Serevite Ore",
+     "quantity": 8
+    },
+    {
+     "name": "Flourishing Ink",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Valdrakken Storage Crate",
+   "expansion": "Dragonflight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Serevite Ore",
+     "quantity": 8
+    },
+    {
+     "name": "Blazing Ink",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Valdrakken Wall Shelf",
+   "expansion": "Dragonflight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Fractured Glass",
+     "quantity": 2
+    },
+    {
+     "name": "Khaz'gorite Ore",
+     "quantity": 2
+    },
+    {
+     "name": "Runed Writhebark",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Algari Fence",
+   "expansion": "War Within",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Core Alloy",
+     "quantity": 1
+    },
+    {
+     "name": "Shadow Ink",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Algari Fencepost",
+   "expansion": "War Within",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Core Alloy",
+     "quantity": 1
+    },
+    {
+     "name": "Shadow Ink",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Dornogal Bookcase",
+   "expansion": "War Within",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Fresh Parchment",
+     "quantity": 30
+    },
+    {
+     "name": "Stunning Sapphire",
+     "quantity": 2
+    },
+    {
+     "name": "Codified Greenwood",
+     "quantity": 4
+    },
+    {
+     "name": "Apricate Ink",
+     "quantity": 9
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Forgeground Market Bins",
+   "expansion": "War Within",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Core Alloy",
+     "quantity": 2
+    },
+    {
+     "name": "Shadow Ink",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Freywold Table",
+   "expansion": "War Within",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Ringing Deeps Ingot",
+     "quantity": 3
+    },
+    {
+     "name": "Codified Greenwood",
+     "quantity": 6
+    },
+    {
+     "name": "Boundless Cipher",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Meadery Storage Chest",
+   "expansion": "War Within",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 26
+    },
+    {
+     "name": "Coreforged Skeleton Key",
+     "quantity": 1
+    },
+    {
+     "name": "Stormcharged Leather",
+     "quantity": 2
+    },
+    {
+     "name": "Core Alloy",
+     "quantity": 5
+    },
+    {
+     "name": "Shadow Ink",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Virtuoso Inking Set"
+   ]
+  },
+  {
+   "name": "Ironforge Chandelier",
+   "expansion": "Classic",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Truesilver Bar",
+     "quantity": 12
+    },
+    {
+     "name": "Mithril Filigree",
+     "quantity": 8
+    },
+    {
+     "name": "Large Opal",
+     "quantity": 8
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Blackrock Lamppost",
+   "expansion": "Classic",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Dark Iron Bar",
+     "quantity": 16
+    },
+    {
+     "name": "Star Ruby",
+     "quantity": 20
+    },
+    {
+     "name": "Lava Core",
+     "quantity": 6
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Shattrath Lamppost",
+   "expansion": "Outland",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Mercurial Adamantite",
+     "quantity": 6
+    },
+    {
+     "name": "Shadowsong Amethyst",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Shattrath Sconce",
+   "expansion": "Outland",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Mercurial Adamantite",
+     "quantity": 3
+    },
+    {
+     "name": "Nightseye",
+     "quantity": 3
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Draenei Crystal Chandelier",
+   "expansion": "Northrend",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Hardened Adamantite Bar",
+     "quantity": 4
+    },
+    {
+     "name": "Earthstorm Diamond",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Kirin Tor Glass Table",
+   "expansion": "Northrend",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 22
+    },
+    {
+     "name": "Cobalt Bar",
+     "quantity": 8
+    },
+    {
+     "name": "Dragon's Eye",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Kirin Tor Sun Chandelier",
+   "expansion": "Northrend",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Cobalt Bar",
+     "quantity": 6
+    },
+    {
+     "name": "Skyflare Diamond",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Smoke Lamp",
+   "expansion": "Cataclysm",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 6
+    },
+    {
+     "name": "Ember Topaz",
+     "quantity": 4
+    },
+    {
+     "name": "Chaos Orb",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Smoke Sconce",
+   "expansion": "Cataclysm",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 10
+    },
+    {
+     "name": "Ember Topaz",
+     "quantity": 4
+    },
+    {
+     "name": "Embersilk Cloth",
+     "quantity": 4
+    },
+    {
+     "name": "Chaos Orb",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Jade Temple Dragon Fountain",
+   "expansion": "Pandaria",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Orb of Mystery",
+     "quantity": 1
+    },
+    {
+     "name": "Trillium Bar",
+     "quantity": 30
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 6
+    },
+    {
+     "name": "Serpent's Eye",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Pandaren Stone Wall",
+   "expansion": "Pandaria",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Ghost Iron Bar",
+     "quantity": 10
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Pandaren Stone Post",
+   "expansion": "Pandaria",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Ghost Iron Bar",
+     "quantity": 6
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 2
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Draenethyst Sconce",
+   "expansion": "Draenor",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Sumptuous Fur",
+     "quantity": 4
+    },
+    {
+     "name": "Sorcerous Fire",
+     "quantity": 2
+    },
+    {
+     "name": "Mastery Taladite",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Draenic Basin",
+   "expansion": "Draenor",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 20
+    },
+    {
+     "name": "Sorcerous Water",
+     "quantity": 12
+    },
+    {
+     "name": "Greater Haste Taladite",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Shaded Suramar Window",
+   "expansion": "Legion",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Imbued Silkweave",
+     "quantity": 3
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 10
+    },
+    {
+     "name": "Gem Chip",
+     "quantity": 20
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Suramar Jeweler's Assortment",
+   "expansion": "Legion",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Skystone",
+     "quantity": 4
+    },
+    {
+     "name": "Argulite",
+     "quantity": 2
+    },
+    {
+     "name": "Pandemonite",
+     "quantity": 2
+    },
+    {
+     "name": "Chemirine",
+     "quantity": 1
+    },
+    {
+     "name": "Maelstrom Sapphire",
+     "quantity": 1
+    },
+    {
+     "name": "Imbued Silkweave",
+     "quantity": 1
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Zandalari Skullfire Lamp",
+   "expansion": "Battle for Azeroth",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Monelite Ore",
+     "quantity": 30
+    },
+    {
+     "name": "Amberblaze",
+     "quantity": 3
+    },
+    {
+     "name": "Platinum Ore",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "“Small Mask of Bwonsamdi, Loa of Graves”",
+   "expansion": "Battle for Azeroth",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Owlseye",
+     "quantity": 2
+    },
+    {
+     "name": "Ultramarine Ink",
+     "quantity": 6
+    },
+    {
+     "name": "Platinum Ore",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Kyrian Floating Lamp",
+   "expansion": "Shadowlands",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Solenium Ore",
+     "quantity": 6
+    },
+    {
+     "name": "Essence of Valor",
+     "quantity": 4
+    },
+    {
+     "name": "Soul Dust",
+     "quantity": 4
+    }
+   ],
+   "notes": [
+    "Jeweler's Tools"
+   ]
+  },
+  {
+   "name": "Maldraxxian Runic Tablet",
+   "expansion": "Shadowlands",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Laestrite Ore",
+     "quantity": 25
+    },
+    {
+     "name": "Essence of Servitude",
+     "quantity": 8
+    },
+    {
+     "name": "Eternal Crystal",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Valdrakken Fence",
+   "expansion": "Dragonflight",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Fractured Glass",
+     "quantity": 2
+    },
+    {
+     "name": "Serevite Ore",
+     "quantity": 18
+    },
+    {
+     "name": "Glossy Stone",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Valdrakken Fencepost",
+   "expansion": "Dragonflight",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Serevite Ore",
+     "quantity": 8
+    },
+    {
+     "name": "Glossy Stone",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Valdrakken Gilded Throne",
+   "expansion": "Dragonflight",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 26
+    },
+    {
+     "name": "Khaz'gorite Ore",
+     "quantity": 6
+    },
+    {
+     "name": "Illimited Diamond",
+     "quantity": 1
+    },
+    {
+     "name": "Glossy Stone",
+     "quantity": 10
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Gundargaz Candelabra",
+   "expansion": "War Within",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Ambivalent Amber",
+     "quantity": 7
+    },
+    {
+     "name": "Crushed Gemstones",
+     "quantity": 14
+    },
+    {
+     "name": "Inverted Prism",
+     "quantity": 1
+    },
+    {
+     "name": "Core Alloy",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Octagonal Ochre Window",
+   "expansion": "War Within",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Ambivalent Amber",
+     "quantity": 4
+    },
+    {
+     "name": "Ringing Deeps Ingot",
+     "quantity": 1
+    },
+    {
+     "name": "Marbled Stone",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Loch Modan Bearskin Rug",
+   "expansion": "Classic",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Rugged Leather",
+     "quantity": 12
+    },
+    {
+     "name": "Cured Rugged Hide",
+     "quantity": 2
+    },
+    {
+     "name": "Rune Thread",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Camp Narache Rug",
+   "expansion": "Classic",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Devilsaur Leather",
+     "quantity": 8
+    },
+    {
+     "name": "Red Dye",
+     "quantity": 2
+    },
+    {
+     "name": "Purple Dye",
+     "quantity": 2
+    },
+    {
+     "name": "Rune Thread",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Arakkoa Decoy Scarecrow",
+   "expansion": "Outland",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Heavy Knothide Leather",
+     "quantity": 6
+    },
+    {
+     "name": "Cobra Scales",
+     "quantity": 4
+    },
+    {
+     "name": "Rune Thread",
+     "quantity": 3
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Outland Mag'har Banner",
+   "expansion": "Outland",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Thick Clefthoof Leather",
+     "quantity": 8
+    },
+    {
+     "name": "Primal Earth",
+     "quantity": 2
+    },
+    {
+     "name": "Primal Life",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Snowfall Tribe Scare-Totem",
+   "expansion": "Northrend",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Heavy Borean Leather",
+     "quantity": 8
+    },
+    {
+     "name": "Eternal Shadow",
+     "quantity": 6
+    },
+    {
+     "name": "Arctic Fur",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Wolvar Postbag",
+   "expansion": "Northrend",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Heavy Borean Leather",
+     "quantity": 14
+    },
+    {
+     "name": "Eternal Air",
+     "quantity": 4
+    },
+    {
+     "name": "Eternal Earth",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Gilnean Spare Saddle",
+   "expansion": "Cataclysm",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Pristine Hide",
+     "quantity": 4
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 4
+    },
+    {
+     "name": "Eternium Thread",
+     "quantity": 8
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Scaled Twilight Mosaic",
+   "expansion": "Cataclysm",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Blackened Dragonscale",
+     "quantity": 20
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 15
+    },
+    {
+     "name": "Heavy Savage Leather",
+     "quantity": 10
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Rolled Scarab Rug",
+   "expansion": "Cataclysm",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 14
+    },
+    {
+     "name": "Heavy Savage Leather",
+     "quantity": 10
+    },
+    {
+     "name": "Eternium Thread",
+     "quantity": 8
+    },
+    {
+     "name": "Volatile Earth",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Wise Pandaren's Bed",
+   "expansion": "Pandaria",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Magnificent Hide",
+     "quantity": 6
+    },
+    {
+     "name": "Ink of Dreams",
+     "quantity": 5
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 3
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Serenity Peak Tent",
+   "expansion": "Pandaria",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Magnificent Hide",
+     "quantity": 8
+    },
+    {
+     "name": "Starlight Ink",
+     "quantity": 5
+    },
+    {
+     "name": "Spirit of Harmony",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Orcish Sleeping Cot",
+   "expansion": "Draenor",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 22
+    },
+    {
+     "name": "Raw Beast Hide",
+     "quantity": 30
+    },
+    {
+     "name": "True Iron Ore",
+     "quantity": 15
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Blackrock Bunkbed",
+   "expansion": "Draenor",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Raw Beast Hide",
+     "quantity": 45
+    },
+    {
+     "name": "True Iron Ore",
+     "quantity": 20
+    },
+    {
+     "name": "Sumptuous Fur",
+     "quantity": 15
+    },
+    {
+     "name": "Primal Spirit",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Tauren Leather Fence",
+   "expansion": "Legion",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Stonehide Leather",
+     "quantity": 20
+    },
+    {
+     "name": "Unbroken Claw",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Tauren Fencepost",
+   "expansion": "Legion",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Stonehide Leather",
+     "quantity": 10
+    },
+    {
+     "name": "Unbroken Claw",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Highmountain Tanner's Frame",
+   "expansion": "Legion",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 34
+    },
+    {
+     "name": "Stonehide Leather",
+     "quantity": 25
+    },
+    {
+     "name": "Felhide",
+     "quantity": 5
+    },
+    {
+     "name": "Unbroken Claw",
+     "quantity": 10
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Sandfury Diplomat's Banner",
+   "expansion": "Battle for Azeroth",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 22
+    },
+    {
+     "name": "Course Leather",
+     "quantity": 20
+    },
+    {
+     "name": "Storm Silver Ore",
+     "quantity": 15
+    },
+    {
+     "name": "Amber Tanning Oil",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Zandalari Ritual Drum",
+   "expansion": "Battle for Azeroth",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Tempest Hide",
+     "quantity": 30
+    },
+    {
+     "name": "Platinum Ore",
+     "quantity": 5
+    },
+    {
+     "name": "Blood-Stained Bone",
+     "quantity": 12
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Margrave's Stitched Leather Rug",
+   "expansion": "Shadowlands",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Desolate Leather",
+     "quantity": 14
+    },
+    {
+     "name": "Gaunt Sinew",
+     "quantity": 5
+    },
+    {
+     "name": "Penumbra Thread",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Maldraxxian Crate",
+   "expansion": "Shadowlands",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Oxxein Ore",
+     "quantity": 6
+    },
+    {
+     "name": "Desolate Leather",
+     "quantity": 12
+    },
+    {
+     "name": "Pallid Bone",
+     "quantity": 12
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Draconic Nesting Bed",
+   "expansion": "Dragonflight",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "Khaz'gorite Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Illimited Diamond",
+     "quantity": 5
+    },
+    {
+     "name": "Dense Hide",
+     "quantity": 10
+    },
+    {
+     "name": "Mireslush Hide",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Valdrakken Market Tent",
+   "expansion": "Dragonflight",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Wildercloth",
+     "quantity": 6
+    },
+    {
+     "name": "Khaz'gorite Ore",
+     "quantity": 7
+    },
+    {
+     "name": "Resilient Leather",
+     "quantity": 60
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Zhevra-Stripe Rug",
+   "expansion": "War Within",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Mosswool Thread",
+     "quantity": 10
+    },
+    {
+     "name": "Thunderous Hide",
+     "quantity": 1
+    },
+    {
+     "name": "Sporecoated Hide",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Well-Lit Incontinental Couch",
+   "expansion": "War Within",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 38
+    },
+    {
+     "name": "Mosswool Thread",
+     "quantity": 10
+    },
+    {
+     "name": "Stormcharged Leather",
+     "quantity": 4
+    },
+    {
+     "name": "Carapace-Backed Hide",
+     "quantity": 6
+    },
+    {
+     "name": "Handful of Bismuth Bolts",
+     "quantity": 9
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Dwarven District Banner",
+   "expansion": "Classic",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Mooncloth",
+     "quantity": 12
+    },
+    {
+     "name": "Yellow Dye",
+     "quantity": 20
+    },
+    {
+     "name": "Rune Thread",
+     "quantity": 4
+    },
+    {
+     "name": "Golden Pearl",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Elder Rise Rug",
+   "expansion": "Classic",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Ironwood Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Bolt of Runecloth",
+     "quantity": 12
+    },
+    {
+     "name": "Red Dye",
+     "quantity": 4
+    },
+    {
+     "name": "Rune Thread",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Grand Drape of the Exiles",
+   "expansion": "Outland",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Bolt of Imbued Netherweave",
+     "quantity": 4
+    },
+    {
+     "name": "Primal Mana",
+     "quantity": 3
+    },
+    {
+     "name": "Rune Thread",
+     "quantity": 3
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Draenei Weaver's Loom",
+   "expansion": "Outland",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Olemba Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Spellcloth",
+     "quantity": 4
+    },
+    {
+     "name": "Primal Mooncloth",
+     "quantity": 4
+    },
+    {
+     "name": "Shadowcloth",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Gilded Dalaran Banner",
+   "expansion": "Northrend",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Spellweave",
+     "quantity": 8
+    },
+    {
+     "name": "Blue Dye",
+     "quantity": 2
+    },
+    {
+     "name": "Red Dye",
+     "quantity": 2
+    },
+    {
+     "name": "Majestic Zircon",
+     "quantity": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Kirin Tor Skyline Banner",
+   "expansion": "Northrend",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Coldwind Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Spellweave",
+     "quantity": 8
+    },
+    {
+     "name": "Moonshroud",
+     "quantity": 8
+    },
+    {
+     "name": "Red Dye",
+     "quantity": 4
+    },
+    {
+     "name": "Blue Dye",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Surwich Expedition Tent",
+   "expansion": "Cataclysm",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Bolt of Embersilk Cloth",
+     "quantity": 20
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 6
+    },
+    {
+     "name": "Powerful Ghostly Spellthread",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "“Unity of Thorns” Tapestry",
+   "expansion": "Cataclysm",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Ashwood Lumber",
+     "quantity": 26
+    },
+    {
+     "name": "Dreamcloth",
+     "quantity": 2
+    },
+    {
+     "name": "Obsidium Bar",
+     "quantity": 2
+    },
+    {
+     "name": "Eternium Thread",
+     "quantity": 8
+    },
+    {
+     "name": "Inferno Ink",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Pandaren Meander Rug",
+   "expansion": "Pandaria",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Bolt of Windwool Cloth",
+     "quantity": 15
+    },
+    {
+     "name": "Greater Pearlescent Spellthread",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Pandaren Fishing Net",
+   "expansion": "Pandaria",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Bolt of Windwool Cloth",
+     "quantity": 5
+    },
+    {
+     "name": "Golden Carp",
+     "quantity": 10
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Karabor Bed",
+   "expansion": "Draenor",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Sumptuous Fur",
+     "quantity": 50
+    },
+    {
+     "name": "Cerulean Pigment",
+     "quantity": 12
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Argussian Circular Rug",
+   "expansion": "Draenor",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Sumptuous Fur",
+     "quantity": 40
+    },
+    {
+     "name": "Cerulean Pigment",
+     "quantity": 15
+    },
+    {
+     "name": "Blackrock Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Primal Spirit",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Beloved Elekk Plushie",
+   "expansion": "Draenor",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Sumptuous Fur",
+     "quantity": 16
+    },
+    {
+     "name": "Cerulean Pigment",
+     "quantity": 5
+    },
+    {
+     "name": "Temporal Crystal",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Circular Shal'dorei Rug",
+   "expansion": "Legion",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Shal'dorei Silk",
+     "quantity": 40
+    },
+    {
+     "name": "Roseate Pigment",
+     "quantity": 15
+    },
+    {
+     "name": "Runic Catgut",
+     "quantity": 8
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Shal'dorei Open-Air Tent",
+   "expansion": "Legion",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Imbued Silkweave",
+     "quantity": 20
+    },
+    {
+     "name": "Demonsteel Bar",
+     "quantity": 12
+    },
+    {
+     "name": "Runic Catgut",
+     "quantity": 12
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Beloved Raptor Plushie",
+   "expansion": "Legion",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Fel-Touched Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Shal'dorei Silk",
+     "quantity": 15
+    },
+    {
+     "name": "Roseate Pigment",
+     "quantity": 5
+    },
+    {
+     "name": "Chaotic Spinel",
+     "quantity": 2
+    },
+    {
+     "name": "Runic Catgut",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Red Dazar'alor Rug",
+   "expansion": "Battle for Azeroth",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Tidespray Linen",
+     "quantity": 30
+    },
+    {
+     "name": "Nylon Thread",
+     "quantity": 12
+    },
+    {
+     "name": "Crimson Ink",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Zanchuli Tapestry",
+   "expansion": "Battle for Azeroth",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Embroidered Deep Sea Satin",
+     "quantity": 16
+    },
+    {
+     "name": "Platinum Ore",
+     "quantity": 2
+    },
+    {
+     "name": "Nylon Thread",
+     "quantity": 20
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Aspirant's Ringed Banner",
+   "expansion": "Shadowlands",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 16
+    },
+    {
+     "name": "Laestrite Ore",
+     "quantity": 12
+    },
+    {
+     "name": "Shrouded Cloth",
+     "quantity": 25
+    },
+    {
+     "name": "Penumbra Thread",
+     "quantity": 5
+    },
+    {
+     "name": "Essence of Valor",
+     "quantity": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Heart of the Forest Banner",
+   "expansion": "Shadowlands",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "Enchanted Lightless Silk",
+     "quantity": 20
+    },
+    {
+     "name": "Penumbra Thread",
+     "quantity": 10
+    },
+    {
+     "name": "Twilight Bark",
+     "quantity": 2
+    },
+    {
+     "name": "Essence of Rebirth",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Kyrian Aspirant's Rolled Cushion",
+   "expansion": "Shadowlands",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 14
+    },
+    {
+     "name": "Shrouded Cloth",
+     "quantity": 12
+    },
+    {
+     "name": "Penumbra Thread",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Draconic Circular Rug",
+   "expansion": "Dragonflight",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Blazing Ink",
+     "quantity": 5
+    },
+    {
+     "name": "Wildercloth Bolt",
+     "quantity": 20
+    },
+    {
+     "name": "Spool of Wilderthread",
+     "quantity": 12
+    },
+    {
+     "name": "Serevite Ore",
+     "quantity": 16
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Tapestry of the Five Flights",
+   "expansion": "Dragonflight",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 28
+    },
+    {
+     "name": "Fractured Glass",
+     "quantity": 3
+    },
+    {
+     "name": "Serevite Ore",
+     "quantity": 3
+    },
+    {
+     "name": "Chronocloth Bolt",
+     "quantity": 1
+    },
+    {
+     "name": "Azureweave Bolt",
+     "quantity": 1
+    },
+    {
+     "name": "Frozen Spellthread",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Dornogal Framed Rug",
+   "expansion": "War Within",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Mosswool Thread",
+     "quantity": 12
+    },
+    {
+     "name": "Duskweave",
+     "quantity": 6
+    },
+    {
+     "name": "Apricate Ink",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Undermine Bean Bag Chair",
+   "expansion": "War Within",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Mosswool Thread",
+     "quantity": 20
+    },
+    {
+     "name": "Weavercloth",
+     "quantity": 2
+    },
+    {
+     "name": "Weavercloth Bolt",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Mushan Dumpling Stack",
+   "expansion": "Pandaria",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Bamboo Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Rice Flour",
+     "quantity": 1
+    },
+    {
+     "name": "100 Year Soy Sauce",
+     "quantity": 1
+    },
+    {
+     "name": "Wildfowl Breast",
+     "quantity": 10
+    },
+    {
+     "name": "Ginseng",
+     "quantity": 10
+    },
+    {
+     "name": "Scallions",
+     "quantity": 50
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 10
+    }
+   ],
+   "notes": [
+    "Cooking Fire"
+   ]
+  },
+  {
+   "name": "Hungry Human's Platter",
+   "expansion": "Draenor",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Shadowmoon Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "True Iron Ore",
+     "quantity": 10
+    },
+    {
+     "name": "Blackrock Barbecue",
+     "quantity": 5
+    },
+    {
+     "name": "Telmor-Aruuna Hard Cheese",
+     "quantity": 5
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Cooking Fire"
+   ]
+  },
+  {
+   "name": "Boralus-Style Lobster Platter",
+   "expansion": "Battle for Azeroth",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Darkpine Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Storm Silver Ore",
+     "quantity": 4
+    },
+    {
+     "name": "Spiced Snapper",
+     "quantity": 5
+    },
+    {
+     "name": "Aromatic Fish Oil",
+     "quantity": 2
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Cooking Fire"
+   ]
+  },
+  {
+   "name": "Caramel Mint Noodle Dish",
+   "expansion": "Shadowlands",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Arden Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Solenium Ore",
+     "quantity": 4
+    },
+    {
+     "name": "Iridescent Ravioli with Apple Sauce",
+     "quantity": 5
+    },
+    {
+     "name": "Phantasmal Haunch",
+     "quantity": 6
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Bruffalon Rib Platter",
+   "expansion": "Dragonflight",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Basilisk Eggs",
+     "quantity": 2
+    },
+    {
+     "name": "Charred Hornswog Steaks",
+     "quantity": 3
+    },
+    {
+     "name": "Thrice-Spiced Mammoth Kabob",
+     "quantity": 4
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 15
+    },
+    {
+     "name": "Khaz'gorite Ore",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Drake Kebab Platter",
+   "expansion": "Dragonflight",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 28
+    },
+    {
+     "name": "Salad on the Side",
+     "quantity": 5
+    },
+    {
+     "name": "Braised Bruffalon Brisket",
+     "quantity": 4
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 15
+    },
+    {
+     "name": "Draconium Ore",
+     "quantity": 10
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Valdrakken Blossomfruit Platter",
+   "expansion": "Dragonflight",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Dragonpine Lumber",
+     "quantity": 22
+    },
+    {
+     "name": "Wild Dragon Fruit",
+     "quantity": 5
+    },
+    {
+     "name": "Pebbled Rock Salts",
+     "quantity": 6
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 15
+    },
+    {
+     "name": "Khaz'gorite Ore",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Dornic Mine and Cheese Platter",
+   "expansion": "War Within",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Stunning Sapphire",
+     "quantity": 2
+    },
+    {
+     "name": "Chopped Mycobloom",
+     "quantity": 25
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 10
+    },
+    {
+     "name": "Bismuth",
+     "quantity": 15
+    },
+    {
+     "name": "Aqirite",
+     "quantity": 5
+    },
+    {
+     "name": "Ironclaw Ore",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Kaheti Predator's Assortment",
+   "expansion": "War Within",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Ringing Deeps Ingot",
+     "quantity": 4
+    },
+    {
+     "name": "Azj-Kahet Special",
+     "quantity": 1
+    },
+    {
+     "name": "Roasted Mycobloom",
+     "quantity": 2
+    },
+    {
+     "name": "Outsider's Provisions",
+     "quantity": 2
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 15
+    }
+   ],
+   "notes": [
+    "Cooking Fire"
+   ]
+  },
+  {
+   "name": "Dornic Sliced Mineloaf",
+   "expansion": "War Within",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Stunning Sapphire",
+     "quantity": 2
+    },
+    {
+     "name": "Chopped Mycobloom",
+     "quantity": 25
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 10
+    },
+    {
+     "name": "Bismuth",
+     "quantity": 15
+    },
+    {
+     "name": "Ironclaw Ore",
+     "quantity": 5
+    },
+    {
+     "name": "Aqirite",
+     "quantity": 5
+    }
+   ],
+   "notes": [
+    "Cooking Fire"
+   ]
+  },
+  {
+   "name": "Earthen Hospitality Cheese-Like Brick",
+   "expansion": "War Within",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Dornic Fir Lumber",
+     "quantity": 5
+    },
+    {
+     "name": "Chopped Mycobloom",
+     "quantity": 10
+    },
+    {
+     "name": "Perfect Preservatives",
+     "quantity": 5
+    },
+    {
+     "name": "Bismuth",
+     "quantity": 8
+    }
+   ],
+   "notes": [
+    "Cooking Fire"
+   ]
+  },
+  {
+   "name": "Haranir Preserving Agents",
+   "expansion": "Midnight",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Wondrous Synergist",
+     "quantity": 4
+    },
+    {
+     "name": "Composite Flora",
+     "quantity": 4
+    },
+    {
+     "name": "Mote of Primal Energy",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Entropic Illuminant",
+   "expansion": "Midnight",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 26
+    },
+    {
+     "name": "Wondrous Synergist",
+     "quantity": 4
+    },
+    {
+     "name": "Mote of Pure Void",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Rootbound Vat",
+   "expansion": "Midnight",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Sanguithorn",
+     "quantity": 4
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Sunsmoke Censer",
+   "expansion": "Midnight",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Tranquility Bloom",
+     "quantity": 5
+    },
+    {
+     "name": "Mote of Light",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Silvermoon Spire Fountain",
+   "expansion": "Midnight",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "Mana Lily",
+     "quantity": 12
+    },
+    {
+     "name": "Aetherlume",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Riftstone",
+   "expansion": "Midnight",
+   "profession": "Alchemy",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Mote of Pure Void",
+     "quantity": 4
+    },
+    {
+     "name": "Sanguithorn",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Gilded Silvermoon Anvil",
+   "expansion": "Midnight",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Sterling Alloy",
+     "quantity": 15
+    },
+    {
+     "name": "Mote of Light",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Gilded Silvermoon Hanger",
+   "expansion": "Midnight",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Sterling Alloy",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Ren'dorei Anvil",
+   "expansion": "Midnight",
+   "profession": "Blacksmithing",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Gloaming Alloy",
+     "quantity": 15
+    },
+    {
+     "name": "Mote of Pure Void",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Animated Sin'dorei Hammer",
+   "expansion": "Midnight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Eversinging Dust",
+     "quantity": 12
+    },
+    {
+     "name": "Mote of Light",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Animated Sin'dorei Pick",
+   "expansion": "Midnight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Eversinging Dust",
+     "quantity": 12
+    },
+    {
+     "name": "Mote of Light",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Ensorcelled Broom",
+   "expansion": "Midnight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Eversinging Dust",
+     "quantity": 15
+    },
+    {
+     "name": "Gleaming Shard",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Font of Gleaming Water",
+   "expansion": "Midnight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Eversinging Dust",
+     "quantity": 20
+    },
+    {
+     "name": "Mote of Light",
+     "quantity": 8
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Ren'dorei Lightpost",
+   "expansion": "Midnight",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Gloaming Alloy",
+     "quantity": 12
+    },
+    {
+     "name": "Aetherlume",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Small Telogrus Lamp",
+   "expansion": "Midnight",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Evercore",
+     "quantity": 4
+    },
+    {
+     "name": "Mote of Pure Void",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Magnificent Towering Bookcase",
+   "expansion": "Midnight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 55
+    },
+    {
+     "name": "Sienna Ink",
+     "quantity": 12
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Gilded Eversong Book",
+   "expansion": "Midnight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 5
+    },
+    {
+     "name": "Munsell Ink",
+     "quantity": 2
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Harandar Signpost",
+   "expansion": "Midnight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 22
+    },
+    {
+     "name": "Sienna Ink",
+     "quantity": 6
+    },
+    {
+     "name": "Mote of Wild Magic",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Brilliant Phoenix Harp",
+   "expansion": "Midnight",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Sanguine Garnet",
+     "quantity": 8
+    },
+    {
+     "name": "Sin'dorei Lens",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Bejeweled Sin'dorei Lyre",
+   "expansion": "Midnight",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Amani Lapis",
+     "quantity": 4
+    },
+    {
+     "name": "Sin'dorei Lens",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Embossed Sin'dorei Fur Rug",
+   "expansion": "Midnight",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Fantastic Fur",
+     "quantity": 8
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Plush Silvermoon Bed",
+   "expansion": "Midnight",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 40
+    },
+    {
+     "name": "Sunfire Silk Bolt",
+     "quantity": 12
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 10
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Chic Silvermoon Pillow",
+   "expansion": "Midnight",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Sunfire Silk Bolt",
+     "quantity": 6
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 4
+    },
+    {
+     "name": "Fantastic Fur",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Eversong Feast Platter",
+   "expansion": "Midnight",
+   "profession": "Cooking",
+   "reagents": [
+    {
+     "name": "Chopped Mycobloom",
+     "quantity": 10
+    },
+    {
+     "name": "Basilisk Eggs",
+     "quantity": 5
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Ren'dorei Void Projector",
+   "expansion": "Midnight",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Gloaming Alloy",
+     "quantity": 12
+    },
+    {
+     "name": "Aetherlume",
+     "quantity": 5
+    },
+    {
+     "name": "Mote of Pure Void",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Ren'dorei Warp Orb",
+   "expansion": "Midnight",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 22
+    },
+    {
+     "name": "Evercore",
+     "quantity": 10
+    },
+    {
+     "name": "Gloaming Alloy",
+     "quantity": 8
+    },
+    {
+     "name": "Mote of Pure Void",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Ren'dorei Stargazer",
+   "expansion": "Midnight",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Gloaming Alloy",
+     "quantity": 15
+    },
+    {
+     "name": "Aetherlume",
+     "quantity": 6
+    },
+    {
+     "name": "Sterling Alloy",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Ren'dorei Crafting Framework",
+   "expansion": "Midnight",
+   "profession": "Engineering",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 35
+    },
+    {
+     "name": "Gloaming Alloy",
+     "quantity": 20
+    },
+    {
+     "name": "Evercore",
+     "quantity": 10
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Ren'dorei Postage Repository",
+   "expansion": "Midnight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Eversinging Dust",
+     "quantity": 25
+    },
+    {
+     "name": "Gleaming Shard",
+     "quantity": 6
+    },
+    {
+     "name": "Mote of Pure Void",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Self-Pouring Sunwine",
+   "expansion": "Midnight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Eversinging Dust",
+     "quantity": 15
+    },
+    {
+     "name": "Mote of Light",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Spellbound Tome of Magics",
+   "expansion": "Midnight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Eversinging Dust",
+     "quantity": 20
+    },
+    {
+     "name": "Mote of Wild Magic",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Rootflame Campfire",
+   "expansion": "Midnight",
+   "profession": "Enchanting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 10
+    },
+    {
+     "name": "Eversinging Dust",
+     "quantity": 12
+    },
+    {
+     "name": "Mote of Light",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Haranir Canopy Bed",
+   "expansion": "Midnight",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 45
+    },
+    {
+     "name": "Void-Tempered Leather",
+     "quantity": 20
+    },
+    {
+     "name": "Fantastic Fur",
+     "quantity": 10
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 12
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Stitched Haranir Rug",
+   "expansion": "Midnight",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 18
+    },
+    {
+     "name": "Fantastic Fur",
+     "quantity": 12
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 8
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Plush Haranir Leather Pillow",
+   "expansion": "Midnight",
+   "profession": "Leatherworking",
+   "reagents": [
+    {
+     "name": "Void-Tempered Leather",
+     "quantity": 8
+    },
+    {
+     "name": "Fantastic Fur",
+     "quantity": 6
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Miniature Haranir Mural",
+   "expansion": "Midnight",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 20
+    },
+    {
+     "name": "Glimmering Gemdust",
+     "quantity": 12
+    },
+    {
+     "name": "Duskshrouded Stone",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Resplendent Highborne Statue",
+   "expansion": "Midnight",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 50
+    },
+    {
+     "name": "Sterling Alloy",
+     "quantity": 20
+    },
+    {
+     "name": "Glimmering Gemdust",
+     "quantity": 12
+    },
+    {
+     "name": "Sanguine Garnet",
+     "quantity": 8
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Shining Sin'dorei Hourglass",
+   "expansion": "Midnight",
+   "profession": "Jewelcrafting",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 15
+    },
+    {
+     "name": "Glimmering Gemdust",
+     "quantity": 10
+    },
+    {
+     "name": "Sin'dorei Lens",
+     "quantity": 4
+    },
+    {
+     "name": "Mote of Light",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Silvermoon Curtains",
+   "expansion": "Midnight",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Sunfire Silk Bolt",
+     "quantity": 25
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 12
+    },
+    {
+     "name": "Mote of Light",
+     "quantity": 5
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Lush Telogrus Carpet",
+   "expansion": "Midnight",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Arcanoweave Bolt",
+     "quantity": 35
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 15
+    },
+    {
+     "name": "Mote of Pure Void",
+     "quantity": 8
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Luxurious Lounge Cushion",
+   "expansion": "Midnight",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Sunfire Silk Bolt",
+     "quantity": 12
+    },
+    {
+     "name": "Fantastic Fur",
+     "quantity": 8
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Voidstrider Saddlebag",
+   "expansion": "Midnight",
+   "profession": "Tailoring",
+   "reagents": [
+    {
+     "name": "Arcanoweave Bolt",
+     "quantity": 10
+    },
+    {
+     "name": "Void-Tempered Leather",
+     "quantity": 6
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Lively Songwriter's Quill",
+   "expansion": "Midnight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 5
+    },
+    {
+     "name": "Sienna Ink",
+     "quantity": 4
+    },
+    {
+     "name": "Mote of Wild Magic",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Sturdy Ren'dorei Cask",
+   "expansion": "Midnight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 25
+    },
+    {
+     "name": "Sienna Ink",
+     "quantity": 8
+    },
+    {
+     "name": "Gloaming Alloy",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Opened Sin'dorei Scroll",
+   "expansion": "Midnight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 8
+    },
+    {
+     "name": "Munsell Ink",
+     "quantity": 5
+    },
+    {
+     "name": "Silverleaf Thread",
+     "quantity": 2
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Homely Sin'dorei Shelf",
+   "expansion": "Midnight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 12
+    },
+    {
+     "name": "Sienna Ink",
+     "quantity": 4
+    }
+   ],
+   "notes": []
+  },
+  {
+   "name": "Restful Bronze Bench",
+   "expansion": "Midnight",
+   "profession": "Inscription",
+   "reagents": [
+    {
+     "name": "Thalassian Lumber",
+     "quantity": 30
+    },
+    {
+     "name": "Sterling Alloy",
+     "quantity": 10
+    },
+    {
+     "name": "Sienna Ink",
+     "quantity": 6
+    }
+   ],
+   "notes": []
+  }
+ ]
+}

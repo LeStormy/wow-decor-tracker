@@ -1,0 +1,87 @@
+<%# Aggregated materials to craft every not-yet-bought item in this expansion. %>
+<div id="<%= dom_id(expansion, :shopping_list) %>"
+     class="rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+  <% list = expansion.shopping_list %>
+  <% lumber_craft = expansion.lumber_needed %>
+  <% remaining = expansion.items_to_craft.count %>
+  <% updated_at = expansion.prices_updated_at %>
+  <% unpriced = list.reject(&:priced?).size %>
+
+  <div class="flex items-center justify-between">
+    <h2 class="text-lg font-semibold text-slate-100">Shopping list</h2>
+    <span class="text-xs text-slate-400"><%= remaining %> items left to craft</span>
+  </div>
+
+  <%# Signature lumber — account-bound, never on the AH. How much to farm depends on whether
+      you've earned the 250-lumber gathering achievement for this expansion. %>
+  <% floor = expansion.lumber_achievement_qty %>
+  <% earned = expansion.lumber_achievement_earned %>
+  <% to_farm = expansion.lumber_to_farm %>
+  <div class="mt-4 rounded-lg border border-emerald-500/30 bg-emerald-500/5 p-3">
+    <div class="flex items-center justify-between">
+      <span class="font-medium text-emerald-200">🪓 <%= expansion.lumber_name %></span>
+      <span class="text-emerald-300 font-semibold tabular-nums"><%= to_farm %> to farm</span>
+    </div>
+    <p class="mt-1 text-xs text-emerald-300/70">
+      Account-bound — can't be bought, must be farmed.
+      <% if earned %>
+        <% if lumber_craft.zero? %>
+          Achievement done and nothing left to craft — no need to farm any.
+        <% else %>
+          Achievement done, so just the <%= lumber_craft %> your remaining crafts need.
+        <% end %>
+      <% elsif lumber_craft >= floor %>
+        Crafting needs <%= lumber_craft %>, already past the <%= floor %> achievement floor.
+      <% else %>
+        Crafting needs <%= lumber_craft %>, but fell <%= floor %> for the gathering achievement.
+      <% end %>
+    </p>
+    <%= button_to toggle_achievement_expansion_path(expansion), method: :patch,
+          class: "mt-2 w-full rounded-md px-2.5 py-1.5 text-xs font-medium transition #{earned ? "bg-emerald-500/20 text-emerald-200 hover:bg-emerald-500/30" : "bg-slate-800 text-slate-300 hover:bg-slate-700"}" do %>
+      <%= earned ? "✓ 250 achievement earned — undo" : "I have the 250 lumber achievement" %>
+    <% end %>
+  </div>
+
+  <% if list.any? %>
+    <%# Auction House grand total for everything still to craft. %>
+    <div class="mt-4 flex items-baseline justify-between rounded-lg bg-slate-800/50 px-3 py-2">
+      <span class="text-sm text-slate-300">Buy all reagents</span>
+      <span class="text-lg font-bold"><%= format_gold(list.sum { |l| l.line_total_copper.to_i }) %></span>
+    </div>
+
+    <ul class="mt-3 divide-y divide-slate-800/70">
+      <% list.each do |line| %>
+        <li class="flex items-center gap-3 py-2">
+          <%# Quantity to buy — the number you read off when shopping the AH. %>
+          <span class="shrink-0 w-14 text-right text-lg font-bold tabular-nums text-amber-300"><%= line.quantity %></span>
+          <span class="min-w-0 flex-1">
+            <span class="block text-slate-100 leading-tight truncate"><%= line.name %></span>
+            <span class="block text-xs text-slate-500 tabular-nums">
+              <%= line.priced? ? safe_join([ format_gold(line.unit_price_copper), " each" ]) : "no price yet" %>
+            </span>
+          </span>
+          <span class="shrink-0 text-right font-medium tabular-nums">
+            <%= line.priced? ? format_gold(line.line_total_copper) : tag.span("—", class: "text-slate-600") %>
+          </span>
+        </li>
+      <% end %>
+    </ul>
+
+    <div class="mt-3 flex items-center justify-between text-xs text-slate-500">
+      <span>
+        <% if updated_at %>
+          Prices updated <%= time_ago_in_words(updated_at) %> ago
+        <% else %>
+          No prices yet — run <code class="text-slate-400">rails blizzard:sync</code>
+        <% end %>
+      </span>
+      <% if unpriced.positive? %>
+        <span title="Reagents with no live Auction House price (new/untradeable)"><%= unpriced %> unpriced</span>
+      <% end %>
+    </div>
+  <% else %>
+    <p class="mt-4 text-sm text-slate-400">
+      🎉 Nothing left to craft here — you already have every item.
+    </p>
+  <% end %>
+</div>
